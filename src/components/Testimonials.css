@@ -1,0 +1,13 @@
+.testimonials-section {
+  background-color: #f6f6f6;
+}
+
+.testimonial-card {
+  border-radius: 12px;
+  background: #ffffff;
+  transition: transform 0.2s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-4px);
+}

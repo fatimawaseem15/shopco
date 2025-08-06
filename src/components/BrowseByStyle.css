@@ -1,0 +1,21 @@
+.browse-style-section {
+  background-color: #ffffff;
+}
+
+.style-card {
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background: #fdfdfd;
+}
+
+.style-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.06);
+}
+
+.style-image {
+  border-radius: 12px;
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+}
